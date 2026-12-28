@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 in sixteen papers</title>
+<link rel="canonical" href="https://haklidir.github.io/2026/">
+<meta property="og:title" content="2026 in sixteen papers">
+<meta property="og:url" content="https://haklidir.github.io/2026/">
+<meta name="description" content="Sixteen papers from 2026 on language models, AI agents, autonomous driving and geothermal energy, with six you can try.">
+<meta name="theme-color" content="#7fd0cb">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light;--sky:#7fd0cb;--lime:#f8fbf9;--sulphur:#f3c433;--iron:#b2331d;--deep:#3a1032;--base:#1d0819;--ink:#2a0f26;--hot:#ff7a3d;--g:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--base);color:var(--ink);font:18px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:.95;letter-spacing:-.005em;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,76px)}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.layer{position:relative;padding:clamp(72px,9vw,130px) var(--g) clamp(56px,7vw,100px)}
+.edge{position:absolute;left:0;top:-1px;width:100%;height:clamp(22px,4vw,54px);display:block}
+.in{max-width:1180px;margin:auto}
+.story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,76px);align-items:center}
+.story+.story{margin-top:clamp(80px,11vw,160px)}
+.copy{display:grid;gap:18px}
+.by{font-size:16px;opacity:.82}
+.note{font-size:15px;line-height:1.4;opacity:.82;margin-top:16px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:8px 16px;border:1.5px solid currentColor;border-radius:4px;background:none;cursor:pointer;font-weight:600;line-height:1.15}
+.seg button[aria-pressed=true]{background:var(--on,var(--ink));color:var(--onc,#fff);border-color:var(--on,var(--ink))}
+.lab{display:block;font-weight:600;margin:20px 0 8px}
+@media(max-width:820px){.story{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.cover{position:relative;height:max(100svh,680px);max-height:1000px;background:var(--sky);overflow:hidden}
+.cover>svg{position:absolute;inset:0;width:100%;height:100%}
+.cover header{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:18px var(--g);font-weight:700}
+.cover nav{display:flex;gap:22px}.cover header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.cover header a:hover{text-decoration:underline}
+.head{position:relative;z-index:2;padding:clamp(4px,2vh,28px) var(--g) 0;pointer-events:none}
+.head h1{font-size:clamp(64px,11.5vw,158px);line-height:.84}
+.head h1 span{display:block}
+.head p{margin-top:16px;font-size:clamp(18px,1.7vw,21px);max-width:32ch;font-weight:600;line-height:1.35}
+.puff{animation:puff 9s ease-in-out infinite alternate}.puff:nth-of-type(2n){animation-duration:12s}
+@keyframes puff{to{transform:translate(14px,-10px)}}
+.well{cursor:pointer}.well:hover .hit,.well:focus-visible .hit{fill:#fff8;}.well:focus-visible{outline:none}
+.drill{display:none}
+@media(min-width:1180px){.drill{display:block;position:fixed;left:22px;top:0;width:8px;height:0;z-index:5;background:#fff;border:2px solid var(--ink);border-top:0;pointer-events:none}.drill::after{content:"";position:absolute;left:-7px;bottom:-15px;border:9px solid transparent;border-top:15px solid var(--ink);border-bottom:0}}
+</style>
+<div class="drill" id="drill" aria-hidden="true"></div>
+<section class="cover" id="top">
+ <svg id="scene" role="group" aria-label="Cross-section of ground with a geothermal plant on the surface and sixteen wells, one per paper, reaching four layers"></svg>
+ <header><a href="https://haklidir.github.io/">Mehmet Haklıdır</a><nav aria-label="Main"><a href="#papers">All papers</a><a href="#about">About</a></nav></header>
+ <div class="head"><h1><span>2026 in</span><span>sixteen papers</span></h1><p>Each well is a paper. How deep it goes tells you the field. Scroll to go down.</p></div>
+</section>
+<main>
+<style>
+#language{background:var(--lime)}
+.rank{display:grid;gap:10px;margin-top:22px;position:relative}
+.rank div{position:absolute;left:0;right:0;height:52px;transition:transform .5s cubic-bezier(.3,.8,.3,1)}
+.rank i{position:absolute;inset:0 auto 0 0;background:var(--sky);transition:width .5s,background .3s;border-radius:0 4px 4px 0}
+.rank b,.rank span{position:absolute;top:13px;font-weight:600}.rank b{left:12px}.rank span{right:8px;font-variant-numeric:tabular-nums}
+.rank .first i{background:var(--sulphur)}
+.file{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;margin-top:24px;align-items:end}
+.hundred{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.hundred i{aspect-ratio:1;border-radius:50%;background:#cfe3df;transition:background .3s}
+.hundred i.f{background:var(--iron)}
+.big{font-size:clamp(84px,11vw,150px);line-height:.8}
+.file p{line-height:1.3;margin-top:12px}
+@media(max-width:480px){.file{gap:18px}}
+</style>
+<section class="layer" id="language" aria-label="Language and finance">
+ <div class="in">
+ <article class="story" id="tr-teb">
+  <div class="copy">
+   <h2>Which model reads Turkish best?</h2>
+   <p>It depends on the job. TR-TEB is a benchmark for text embeddings, the number codes that let software search and sort by meaning. It puts 45 open models through 47 Turkish datasets, seven of them built for this work. Change the task and the leader changes.</p>
+   <p class="by">Ömer Arslan, Atalay Çelik, Yusuf Aslan, Hasan Fatih Durkaya, Mustafa Furkan Zenginoğlu, Musa Alperen Yılmaz, Merve Gül Kantarcı, Mehmet Haklıdır</p>
+   <p><a href="https://aclanthology.org/2026.lrec-1.862/">Read the LREC 2026 paper</a></p>
+  </div>
+  <div>
+   <div class="seg" id="tasks" role="group" aria-label="Task"></div>
+   <div class="rank" id="rank" aria-live="polite"></div>
+   <p class="note">The five models with the highest overall scores, out of 45. Scores are from Table 2 of the paper.</p>
+  </div>
+ </article>
+ <article class="story" id="credit">
+  <div class="copy">
+   <h2>Same finances, new diploma. Same decision?</h2>
+   <p>Seven language models scored the same 100 commercial credit and cheque profiles. Then one line changed: the customer’s highest level of education. The finances stayed exactly as they were. Many of the decisions did not.</p>
+   <p class="by">Mustafa Furkan Zenginoğlu, Zeynep Beyda Kara, Hasan Fatih Durkaya, Mehmet Haklıdır, Tuna Çakar</p>
+   <p><a href="https://aclanthology.org/2026.finnlp-1.25/">Read the FinNLP 2026 paper</a></p>
+  </div>
+  <div>
+   <span class="lab" style="margin-top:0">Highest education level</span>
+   <div class="seg" id="edu" role="group" aria-label="Highest education level"></div>
+   <span class="lab">Model</span>
+   <div class="seg" id="llm" role="group" aria-label="Model"></div>
+   <div class="file" aria-live="polite"><div><div class="big" id="flip"></div><p id="fliptext"></p></div><div class="hundred" id="hundred" aria-hidden="true"></div></div>
+   <p class="note">Flip rates against a neutral description of the same customer, zero-shot prompts, Table 5 of the paper. Scores run from 0 to 100, and higher means riskier.</p>
+  </div>
+ </article>
+ </div>
+</section>
+
+<style>
+#agents{background:var(--sulphur)}
+.panel{background:#fff;border-radius:6px;padding:clamp(18px,2.6vw,32px)}
+.panel svg{display:block;width:100%;height:150px}
+.rng{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--ink);cursor:pointer}
+.rng .lab{margin-bottom:0}
+.meter{position:relative;height:26px;background:#eee6ec;border-radius:3px;margin:44px 0 18px}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--ink);border-radius:3px;transition:width .3s}
+.meter u{position:absolute;left:45%;top:-8px;bottom:-8px;width:3px;background:var(--iron)}
+.meter span{position:absolute;left:45%;bottom:100%;margin-bottom:10px;transform:translateX(-50%);font-size:15px;white-space:nowrap;color:var(--iron);font-weight:600}
+.verdict{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:800;font-size:44px;line-height:1}
+.chat{display:grid;gap:8px;margin-bottom:20px}
+.chat p{padding:10px 14px;border-radius:14px;max-width:88%;line-height:1.35}
+.chat p:first-child{background:#eee6ec;justify-self:end;border-bottom-right-radius:2px}.chat p:last-child{background:var(--iron);color:#fff;justify-self:start;border-bottom-left-radius:2px}
+.nodes{display:grid;gap:5px;list-style:none;margin:0;padding:0}
+.nodes button{position:relative;width:100%;min-height:44px;border:0;background:#f4eff3;text-align:left;padding:8px 14px;display:flex;justify-content:space-between;gap:12px;font-weight:600;cursor:pointer;overflow:hidden;border-radius:3px}
+.nodes i{position:absolute;inset:0 auto 0 0;background:var(--sulphur)}.nodes span{position:relative}
+.nodes button[aria-pressed=true]::after{content:"";position:absolute;inset:0;border:3px solid var(--ink);border-radius:3px}
+.why{margin-top:16px;min-height:4.6em}
+</style>
+<section class="layer" id="agents" aria-label="Agents and consent">
+ <svg class="edge" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true"><path fill="#f8fbf9" d="M0 0H1200V22C1050 56 930 8 760 26S430 58 270 28 90 12 0 34Z"/></svg>
+ <div class="in">
+ <article class="story" id="consent">
+  <div class="copy">
+   <h2>How far can one yes travel?</h2>
+   <p>A patient agrees to “daily care” from a robot nurse. The nurse asks a pharmacy robot, which asks a bedside robot to give the medicine. Does the first yes still cover it? This paper scores how much a consent has worn down along the chain, and says when a robot has to stop and ask again.</p>
+   <p class="by">Mehmet Haklıdır</p>
+   <p><a href="https://arxiv.org/abs/2605.16300">Read the ICRA 2026 workshop paper</a></p>
+  </div>
+  <div class="panel">
+   <svg id="chain" aria-hidden="true"></svg>
+   <span class="lab" style="margin-top:8px">What the last robot is about to do</span>
+   <div class="seg" id="act" role="group" aria-label="Action"></div>
+   <div class="rng"><div><label class="lab" for="depth">Robots in the chain: <output id="depthv">3</output></label><input type="range" id="depth" min="1" max="5" value="3"></div>
+   <div><label class="lab" for="hours">Hours since the yes: <output id="hoursv">3</output></label><input type="range" id="hours" min="0" max="8" value="3"></div></div>
+   <div class="meter" id="meter"><i></i><u></u><span>Ask again above 0.45</span></div>
+   <div aria-live="polite"><div class="verdict" id="verdict"></div><p id="vtext"></p></div>
+   <p class="note">Formula, weights and threshold are from the paper’s worked example. They illustrate the framework and were not measured on real robots.</p>
+  </div>
+ </article>
+ <article class="story" id="accountability">
+  <div class="copy">
+   <h2>The chatbot was wrong. Who answers for it?</h2>
+   <p>In 2024 Air Canada was held liable for what its chatbot told a grieving passenger about refunds. This paper replays the case with seven components behind the chat window. It then walks backward from the mistake, asking of each one: had you acted differently, would the harm have happened?</p>
+   <p class="by">Mehmet Haklıdır</p>
+   <p><a href="https://doi.org/10.1145/3816046.3816264">Read the CUI 2026 paper</a></p>
+  </div>
+  <div class="panel">
+   <div class="chat"><p>Can I book at full price now and claim the bereavement fare later?</p><p>Yes, you can claim it after you travel.</p></div>
+   <span class="lab">Select a component</span>
+   <ol class="nodes" id="nodes"></ol>
+   <p class="why" id="why" aria-live="polite"></p>
+   <p class="note">Chat shortened from the paper’s scenario, which extends the real case. Scores run from 0 to 1 and use the paper’s illustrative weights.</p>
+  </div>
+ </article>
+ </div>
+</section>
+
+<style>
+#machines{background:var(--iron);color:#fff;--on:#fff;--onc:var(--iron)}
+.road{display:block;width:100%;height:104px;background:var(--ink);border-radius:4px}
+.cap{display:block;font-weight:600;margin:16px 0 6px}
+.bars{display:grid;gap:7px;margin-top:28px}
+.bars div{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr) 3.2em;gap:12px;align-items:center;line-height:1.2}
+.bars i{height:20px;background:#fff6;border-radius:0 3px 3px 0}.bars .w i{background:var(--sulphur)}.bars .w{font-weight:700}
+.bars span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.play{min-height:44px;margin-left:auto}
+@media(max-width:480px){.bars div{grid-template-columns:minmax(0,8.6em) minmax(0,1fr) 2.8em;font-size:16px}}
+</style>
+<section class="layer" id="machines" aria-label="Machines and industry">
+ <svg class="edge" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true"><path fill="#f3c433" d="M0 0H1200V36C1080 6 960 50 800 34S560 6 400 26 130 56 0 20Z"/></svg>
+ <div class="in">
+ <article class="story" id="driving">
+  <div class="copy">
+   <h2>It never doubted the car it couldn’t see</h2>
+   <p>A driving agent learns from a teacher that sees the whole road. The plan was to lean on the teacher whenever the agent felt unsure. With half the cars hidden, it hardly ever did. A hidden car was missing from the agent’s input and from its predictions, so nothing looked wrong. A plain fixed schedule worked better.</p>
+   <p class="by">Mehmet Haklıdır</p>
+   <p><a href="https://arxiv.org/abs/2605.26155">Read the CVPR 2026 workshop paper</a></p>
+  </div>
+  <div>
+   <div class="seg" id="occ" role="group" aria-label="Share of cars hidden"></div>
+   <span class="cap">The road</span><svg class="road" id="real" aria-hidden="true"></svg>
+   <span class="cap" id="seen"></span><svg class="road" id="view" aria-hidden="true"></svg>
+   <div class="bars" id="rl"></div>
+   <p class="note">The road is an illustration. Bars show the mean score with 50% of cars hidden, over three training runs per method.</p>
+  </div>
+ </article>
+ </div>
+</section>
+
+<style>
+#geothermal{background:var(--deep);color:#fdeee6;--on:var(--hot);--onc:var(--base)}
+#dots{display:block;width:100%;margin-top:26px}
+.count{display:flex;align-items:flex-end;gap:20px;margin-top:24px}.count p{padding-bottom:2px;line-height:1.3}
+.count .big{color:var(--hot);min-width:1.45em}
+</style>
+<section class="layer" id="geothermal" aria-label="Geothermal energy">
+ <svg class="edge" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true"><path fill="#b2331d" d="M0 0H1200V18C1060 44 900 14 720 38S420 10 260 34 80 48 0 26Z"/></svg>
+ <div class="in">
+ <article class="story" id="evidence">
+  <div class="copy">
+   <h2>626 studies. How many reached a working plant?</h2>
+   <p>Artificial intelligence for geothermal energy has a large literature. This review covers 626 journal articles, published between 1987 and 2026, and records what each one had been tested on. Go through the steps and watch the field empty out.</p>
+   <p>The data is improving. The share of articles evaluated in the field rose from 13% in 2018 to 43% in 2025.</p>
+   <p class="by">Füsun Servin Tut Haklıdır, Mehmet Haklıdır</p>
+   <p><a href="https://doi.org/10.1007/s12145-026-02268-7">Read the Earth Science Informatics paper</a></p>
+  </div>
+  <div>
+   <div class="seg" id="ev" role="group" aria-label="Level of testing"></div>
+   <div class="count" aria-live="polite"><div class="big" id="evn"></div><p id="evt"></p></div>
+   <canvas id="dots" aria-hidden="true"></canvas>
+   <p class="note">One dot is one article. Which dots light up is arbitrary. The counts are from the paper.</p>
+  </div>
+ </article>
+ </div>
+</section>
+</main>
+
+<style>
+#papers{background:var(--base);color:#f7e9f2}
+#papers h2{margin-bottom:36px}
+.group{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px 40px;padding:28px 0;border-top:1px solid #ffffff38}
+.group h3{margin:0;font-size:22px;line-height:1.2}
+.group ul{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.group li a{font-weight:600;font-size:19px;line-height:1.3}
+.group small{display:block;font-size:16px;opacity:.8;margin-top:4px;line-height:1.4}
+footer{background:var(--base);color:#f7e9f2;padding:20px var(--g) 72px}
+footer .in{display:grid;gap:14px;border-top:1px solid #ffffff38;padding-top:32px}
+@media(max-width:820px){.group{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section class="layer" id="papers">
+ <svg class="edge" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true"><path fill="#3a1032" d="M0 0H1200V30C1040 8 900 52 740 32S480 12 300 36 110 20 0 30Z"/></svg>
+ <div class="in"><h2>All sixteen papers</h2><div id="bib"></div></div>
+</section>
+<footer id="about"><div class="in">
+ <p>Mehmet Haklıdır is Director of the Artificial Intelligence Institute at TÜBİTAK BİLGEM. His research covers AI agents and governance, reinforcement learning, language technologies and AI for geothermal energy.</p>
+ <p><a href="https://haklidir.github.io/">haklidir.github.io</a></p>
+ <p class="by">The format was inspired by <a href="https://cyberiada.github.io/2026.html">Cyberiad Lab’s 2026 in eleven papers</a>.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seg=(id,items,on,cb)=>{const el=$(id);el.innerHTML=items.map((t,i)=>`<button type="button" aria-pressed="${i===on}">${t}</button>`).join('');
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;[...el.children].forEach(c=>c.setAttribute('aria-pressed',c===b));cb([...el.children].indexOf(b))};cb(on)};
+
+// Papers: [layer, title, authors, venue, url, story id]
+const F='Füsun Servin Tut Haklıdır, Mehmet Haklıdır',M='Mehmet Haklıdır',S='https://haklidir.github.io/publications/',D='https://doi.org/';
+const L=['Language and finance','Agents and consent','Machines and industry','Geothermal energy'];
+const P=[
+[0,'TR-TEB: Turkish Text Embedding Benchmark','Ömer Arslan, Atalay Çelik, Yusuf Aslan, Hasan Fatih Durkaya, Mustafa Furkan Zenginoğlu, Musa Alperen Yılmaz, Merve Gül Kantarcı, Mehmet Haklıdır','LREC 2026','https://aclanthology.org/2026.lrec-1.862/','tr-teb'],
+[1,'Who Is Accountable When the Agent Speaks? Toward Accountability Graphs for Conversational AI Chains',M,'CUI 2026',D+'10.1145/3816046.3816264','accountability'],
+[3,'Predicting dissolved lithium in geothermal fluids from routine hydrogeochemistry: a machine learning framework with calibrated uncertainty quantification',F,'Earth Science Informatics',D+'10.1007/s12145-026-02207-6'],
+[1,'The Consent Vacuum: When Agents Interact Without Humans','Mehmet Haklıdır, Osman Gazi Güçlütürk','IAIL 2026 at HHAI 2026',S+'consent-vacuum-iail-2026/'],
+[2,'When Does Adaptive Guidance Help? Belief-Aware Privileged Distillation for Autonomous Driving Under Partial Observability',M,'CVPR 2026 Workshop on Autonomous Driving','https://arxiv.org/abs/2605.26155','driving'],
+[3,'Advancing geothermal reservoir temperature prediction in the Western Anatolia (Türkiye) using synthetic hydrogeochemical data from rank–Gaussian copulas',F,'Geothermics',D+'10.1016/j.geothermics.2026.103760'],
+[0,'Same Financials, Different Identity: A Counterfactual Audit of Demographic Sensitivity in LLM-Based Credit-Risk Scoring','Mustafa Furkan Zenginoğlu, Zeynep Beyda Kara, Hasan Fatih Durkaya, Mehmet Haklıdır, Tuna Çakar','FinNLP 2026','https://aclanthology.org/2026.finnlp-1.25/','credit'],
+[1,'Consent Chain Degradation in Embodied Multi-Agent Systems: Bridging the Gap Between AI Agent Governance and Robot Ethics',M,'ICRA 2026 Workshop on Robot Ethics','https://arxiv.org/abs/2605.16300','consent'],
+[2,'Artificial Intelligence in Washing Machines: A Systematic Review','F. Canan Pembe Muhtaroğlu, İsmail Bilgen, Murat Delibalta, Erman Kiremit, Mehmet Haklıdır','Neural Computing and Applications',S+'ai-washing-machines-review-nca-2026/'],
+[3,'Artificial intelligence for geothermal energy systems: a systematic evidence map of validation, transferability and deployment readiness',F,'Earth Science Informatics',D+'10.1007/s12145-026-02268-7','evidence'],
+[1,'Ajan Toplumlarında Rızanın Çöküşü: Clawdbot/Moltbook Vakası Üzerinden Sosyoteknik Bir Analiz','Mehmet Haklıdır, Büşra Tufan','İstanbul Üniversitesi Sosyoloji Dergisi, in Turkish',D+'10.26650/SJ.2025.46.1.1135'],
+[3,'From Fuzzy Logic to Agentic AI: Dynamic Reservoir Management for Long-Term Geothermal Sustainability',F,'World Geothermal Congress 2026',S+'fuzzy-to-agentic-reservoir-management-wgc-2026/'],
+[2,'Türkiye’s AI Ecosystem: Key Actors, Research Institutes, Startups, and Collaborations',M,'Artificial Intelligence and National Technology Reflections, TÜBA',D+'10.53478/TUBA.978-625-6110-86-1.ch16'],
+[0,'Explainable Bad Check Risk Using Hybrid Machine Learning and Large Language Models in Natural Language','Mustafa Furkan Zenginoğlu, Zeynep Beyda Olgun, Hasan Fatih Durkaya, Mehmet Haklıdır, Tuna Çakar','SIU 2026, in Turkish',D+'10.1109/SIU71813.2026.11636496'],
+[3,'Agent-Based Reinforcement Learning for Geochemical Control in Geothermal Energy Systems',F,'AI in the Geosciences, Geological Society of London',S+'geochemical-control-rl-gsl-2026/'],
+[1,'From Chat to Agent: Why Consent Breaks When AI Acts on Your Behalf',M,'CHI 2026 Workshop',S+'chat-to-agent-chi-2026/']];
+$('bib').innerHTML=L.map((l,k)=>`<div class="group"><h3>${l}</h3><ul>${P.map((p,i)=>p[0]===k?`<li id="paper-${i+1}"><a href="${p[4]}">${p[1]}</a><small>${p[2]}</small><small>${p[3]}</small></li>`:'').join('')}</ul></div>`).join('');
+
+// Cover
+const scene=()=>{const el=$('scene'),W=el.clientWidth,H=el.clientHeight,wide=W>820,gy=H*(wide?.56:.6),C=['#f8fbf9','#f3c433','#b2331d','#3a1032'];
+ const rest=H-gy,ys=[0,.2,.45,.68,1].map(f=>gy+rest*f);
+ const wave=(y,a,s)=>{let d=`M0 ${y+a*Math.sin(s)}`;const n=wide?7:4,w=W/n;for(let i=1;i<=n;i++)d+=` Q${(i-.5)*w} ${y+a*Math.sin(s+i*1.9)*1.8} ${i*w} ${y+a*Math.sin(s+i*2.3)}`;return d+` V${H} H0Z`};
+ const hill=(y,h,s,c)=>{let d=`M0 ${y-h*.4}`;const n=5;for(let i=1;i<=n;i++)d+=` Q${(i-.5)*W/n} ${y-h*(1+.55*Math.sin(s+i*2.1))} ${i*W/n} ${y-h*(.45+.25*Math.cos(s+i*1.7))}`;return `<path d="${d} V${H} H0Z" fill="${c}"/>`};
+ const k=wide?Math.min(1.25,H/760):.62, px=W*(wide?.76:.72);
+ let s=hill(gy,rest*(wide?.34:.16),1,'#5fbab6')+hill(gy,rest*(wide?.2:.09),3.4,'#3c9a99');
+ // plant: steam, towers, hall, pipes
+ const puff=(x,y,r)=>`<circle class="puff" cx="${x}" cy="${y}" r="${r}" fill="#fff"/>`;
+ s+=`<g transform="translate(${px} ${gy+3}) scale(${k})"><g opacity=".94">${[[-92,-150,26],[-74,-184,34],[-40,-222,42],[8,-258,50],[-14,-150,24],[8,-186,32],[44,-222,40],[70,-280,46],[118,-306,36]].map(p=>puff(...p)).join('')}</g>
+ ${[-92,-14].map(x=>`<path d="M${x-36} 0C${x-22} -46 ${x-20} -84 ${x-27} -128H${x+27}C${x+20} -84 ${x+22} -46 ${x+36} 0Z" fill="#fff"/><path d="M${x+4} 0C${x+10} -46 ${x+9} -84 ${x+7} -128H${x+27}C${x+20} -84 ${x+22} -46 ${x+36} 0Z" fill="#b9dcd8"/><ellipse cx="${x}" cy="-128" rx="27" ry="5" fill="#2a0f26"/>`).join('')}
+ <path d="M44 0V-58L92 -76V-58L140 -76V0Z" fill="#b2331d"/><path d="M140 0V-76H176V0Z" fill="#7f2213"/><path d="M54 -40H70V-24H54ZM80 -40H96V-24H80ZM106 -40H122V-24H106Z" fill="#f3c433"/>
+ <path d="M-250 -14H-134M-250 -14V0M-196 -14V0M-134 -14V-30H-120" stroke="#2a0f26" stroke-width="6" fill="none"/></g>`;
+ for(let i=0;i<4;i++)s+=`<path d="${wave(ys[i],i?rest*.018:3,i*1.4)}" fill="${C[i]}"/>`;
+ s+=`<path d="${wave(H-rest*.09,rest*.02,2.2)}" fill="#ff7a3d"/><path d="${wave(H-rest*.035,rest*.015,4)}" fill="#f3c433"/>`;
+ // wells
+ const x0=wide?Math.max(W*.05,20)+235:22,x1=W-(wide?W*.05:20),fs=wide?19:16;
+ const lab=L.map((l,i)=>`<text x="${Math.max(W*.05,20)}" y="${wide?(ys[i]+(i==3?H-rest*.09:ys[i+1]))/2+fs*.35:ys[i]+26}" font-size="${fs}" font-weight="700" fill="${i<2?'#2a0f26':'#fff'}" stroke="${C[i]}" stroke-width="9" stroke-linejoin="round" paint-order="stroke">${l}</text>`).join('');
+ const wells=P.map((p,i)=>{const x=x0+(x1-x0)*i/(P.length-1),a=ys[p[0]],b=p[0]==3?H-rest*.09:ys[p[0]+1],y=a+(b-a)*(wide?.42+.36*((i*7%5)/4):.64+.18*((i*7%5)/4)),st=p[5],r=st?(wide?10:7):(wide?5:4);
+  return `<a class="well" href="#${st||'paper-'+(i+1)}" aria-label="${p[1].replace(/"/g,'')}"><title>${p[1]}</title><rect class="hit" x="${x-9}" y="${gy-22}" width="18" height="${y-gy+36}" fill="transparent" rx="9"/><path d="M${x} ${gy-10}V${y}" stroke="#fff" stroke-width="${wide?6:5}"/><path d="M${x} ${gy-10}V${y}" stroke="#2a0f26" stroke-width="${wide?3:2.5}"/><path d="M${x-5} ${gy-10}h10M${x-3} ${gy-15}h6" stroke="#2a0f26" stroke-width="3"/><circle cx="${x}" cy="${y}" r="${r}" fill="${st?'#7fd0cb':'#fff'}" stroke="#2a0f26" stroke-width="3"/></a>`}).join('');
+ el.setAttribute('viewBox',`0 0 ${W} ${H}`);el.innerHTML=s+(wide?lab+wells:wells+`<g style="pointer-events:none">${lab}</g>`)};
+const roScene=new ResizeObserver(scene);roScene.observe($('scene'));
+const drill=()=>{const d=document.documentElement;$('drill').style.opacity=scrollY>40?1:0;$('drill').style.height=Math.max(0,(innerHeight-24)*scrollY/(d.scrollHeight-innerHeight))+'px'};
+addEventListener('scroll',drill,{passive:true});drill();
+
+// TR-TEB, Table 2
+const TM=[['Qwen3-Embedding-8B',64.58,80.86,37.74,76.30,59.62,68.39],['Jina-Embeddings-v3',64.18,80.17,36.76,79.31,57.90,66.73],['BGE-m3',63.76,80.15,30.24,77.08,59.30,72.04],['Qwen3-Embedding-4B',63.72,80.13,36.83,75.53,57.88,68.22],['BGE-Multilingual-Gemma2',63.02,81.81,38.73,76.76,48.24,69.56]];
+$('rank').style.height=5*60-8+'px';$('rank').innerHTML=TM.map(m=>`<div><i></i><b>${m[0]}</b><span></span></div>`).join('');
+seg('tasks',['Overall','Classification','Clustering','Similarity','Retrieval','Pair matching'],0,t=>{const o=TM.map((m,i)=>i).sort((a,b)=>TM[b][t+1]-TM[a][t+1]);
+ o.forEach((i,r)=>{const d=$('rank').children[i],v=TM[i][t+1];d.style.transform=`translateY(${r*60}px)`;d.className=r?'':'first';d.children[0].style.width=`calc(${v}% - 0px)`;d.children[2].textContent=v.toFixed(2)})});
+
+// Credit audit, Table 5
+const CM=[['Gemma-3-12B',5.91,31,-3.40,19],['Gemma-3-27B',11.49,33,-4.58,9],['Gemma-4-31B',8.33,42,3.52,30],['OSS-20B',7.69,24,3.07,23],['OSS-120B',5.37,25,.52,16],['Qwen3-8B',4.46,17,1.46,22],['Qwen3-32B',1.68,12,-4.05,15]];
+let cm=2,ce=0;$('hundred').innerHTML='<i></i>'.repeat(100);
+const credit=()=>{const r=CM[cm],d=r[1+2*ce],f=r[2+2*ce];$('flip').textContent=f+'%';$('fliptext').textContent=`of decisions flipped. The average risk score ${d>0?'rose':'fell'} by ${Math.abs(d).toFixed(1)} points.`;
+ [...$('hundred').children].forEach((e,i)=>e.className=(i*37%100)<f?'f':'')};
+seg('edu',['Primary school','Doctorate'],0,i=>{ce=i;credit()});seg('llm',CM.map(m=>m[0]),2,i=>{cm=i;credit()});
+
+// Consent score: 0.4 IR + 0.2 t/8 + 0.2 D/5 + 0.2 A
+const A=[['Move a pillow',.1,.1],['Give medicine',.6,.3],['Throw out belongings',null,null]];let act=1;
+const consent=()=>{const D=+$('depth').value,h=+$('hours').value,a=A[act],halt=a[1]===null,g=halt?1:.4*a[1]+.2*h/8+.2*D/5+.2*a[2];
+ $('depthv').textContent=D;$('hoursv').textContent=h;$('meter').firstChild.style.width=g*100+'%';$('meter').style.visibility=halt?'hidden':'visible';
+ const over=halt||g>.45;$('verdict').textContent=halt?'Stop and ask':over?'Ask again':'Go ahead';$('verdict').style.color=over?'#b2331d':'#14706c';
+ $('vtext').textContent=halt?'This can’t be undone, so the score doesn’t matter. The robot needs an explicit yes.':`The score is ${g.toFixed(3)}. ${over?'The first yes no longer covers this.':'The first yes still covers this.'}`;
+ const el=$('chain'),W=el.clientWidth,n=D+1,x=i=>34+(W-68)*i/(n-1);let s='';
+ for(let i=0;i<D;i++){const w=Math.max(1.5,13*(1-(i+.4)/5.4));s+=`<path d="M${x(i)} 76H${x(i+1)}" stroke="#1aa39c" stroke-width="${w}" ${i>2?'stroke-dasharray="7 7"':''}/>`}
+ s+=`<g transform="translate(${x(0)} 76)"><circle cy="-18" r="13" fill="#2a0f26"/><path d="M-22 34C-22 -8 22 -8 22 34Z" fill="#2a0f26"/></g>`;
+ for(let i=1;i<=D;i++){const l=i===D;s+=`<g transform="translate(${x(i)} 76)"><path d="M0 -34V-44" stroke="#2a0f26" stroke-width="3"/><circle cy="-46" r="4" fill="${l?(over?'#b2331d':'#1aa39c'):'#2a0f26'}"/><rect x="-19" y="-34" width="38" height="28" rx="7" fill="${l?'#f3c433':'#fff'}" stroke="#2a0f26" stroke-width="3"/><circle cx="-7" cy="-20" r="3.5" fill="#2a0f26"/><circle cx="7" cy="-20" r="3.5" fill="#2a0f26"/><rect x="-15" y="-2" width="30" height="34" rx="5" fill="${l?'#f3c433':'#fff'}" stroke="#2a0f26" stroke-width="3"/></g>`}
+ s+=`<text x="${x(0)}" y="136" font-size="15" font-weight="600" text-anchor="middle" fill="#2a0f26">Patient</text>`;el.innerHTML=s};
+$('depth').oninput=$('hours').oninput=consent;seg('act',A.map(a=>a[0]),1,i=>{act=i;consent()});const roChain=new ResizeObserver(consent);roChain.observe($('chain'));
+
+// Accountability graph
+const N=[['Intent parser',0,'Read the message correctly: bereavement, route, urgency. It is not identified as a cause.'],
+['Orchestrator',.43,'Set how the synthesis agent should settle conflicts. Preventing the harm would take a new setting and a second run, so it carries secondary responsibility.'],
+['Policy retrieval',0,'Sent the search to the knowledge base. It is not identified as a cause.'],
+['Knowledge base',.80,'Returned the current rule and an outdated FAQ without flagging that they disagree. It works within set limits, which lowers its score.'],
+['Synthesis agent',.97,'Saw both sources and picked the outdated one. Changing this one choice would have prevented the harm, and the choice was entirely its own.'],
+['Empathy filter',0,'Softened the tone of the answer. It is not identified as a cause.'],
+['Delivery',0,'Spoke the wrong answer. The harm shows up here, but it did not start here.']];
+$('nodes').innerHTML=N.map((n,i)=>`<li><button type="button" aria-pressed="false"><i style="width:${n[1]*100}%"></i><span>${n[0]}</span><span>${n[1]?n[1].toFixed(2):''}</span></button></li>`).join('');
+const nb=[...$('nodes').querySelectorAll('button')],pick=i=>{nb.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('why').textContent=N[i][2]};nb.forEach((b,i)=>b.onclick=()=>pick(i));pick(4);
+
+// Driving
+let occ=.5,cars=[],hid=[],t0=0,seenRoad=false;
+const car=(x,y,c,o=1)=>`<g transform="translate(${x} ${y})" opacity="${o}"><rect x="-21" y="-10" width="42" height="20" rx="6" fill="${c}"/><rect x="3" y="-7.5" width="9" height="15" rx="2" fill="#2a0f26"/><rect x="-15" y="-7.5" width="6" height="15" rx="2" fill="#2a0f26"/></g>`;
+cars=[[.16,0,.9],[.52,0,.7],[.66,1,.8],[.88,2,.6]];
+const draw=t=>{const W=$('real').clientWidth,Y=[20,52,84];const lanes=o=>[36,68].map(y=>`<path d="M${-(t*.06*(calm?0:1))%40} ${y}H${W+40}" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-dasharray="20 20"/>`).join('');
+ const at=cars.map((c,i)=>[(c[0]+.035*Math.sin(t/1500*c[2]+i*2))*W,Y[c[1]]]),ego=car(W*.32,Y[1],'#7fd0cb');
+ $('real').innerHTML=lanes()+at.map(p=>car(...p,'#fff')).join('')+ego;$('view').innerHTML=lanes()+at.map((p,i)=>hid[i]?'':car(...p,'#fff')).join('')+ego};
+const roll=()=>{hid=cars.map(()=>Math.random()<occ);const n=hid.filter(Boolean).length;return n};
+seg('occ',['10% hidden','25% hidden','50% hidden'],2,i=>{occ=[.1,.25,.5][i];if(calm)hid=[0,1,0,1].map((v,j)=>i===2?!!v:i===1?j===1:false);else roll();$('seen').textContent='What the agent sees';draw(t0)});
+if(!calm){const io=new IntersectionObserver(e=>{const was=seenRoad;seenRoad=e[0].isIntersecting;if(seenRoad&&!was)requestAnimationFrame(loop)});let last=0;
+ const loop=t=>{t0=t;if(t-last>1100){last=t;roll()}draw(t);if(seenRoad)requestAnimationFrame(loop)};io.observe($('real'))}
+const roRoad=new ResizeObserver(()=>draw(t0));roRoad.observe($('real'));
+$('rl').innerHTML=[['Fixed schedule',116.5,1],['Constant, strong',105.6],['Constant, weak',96.2],['Adaptive',89.2],['No teacher',75.2]].map(r=>`<div class="${r[2]?'w':''}"><span>${r[0]}</span><i style="width:${r[1]/116.5*100}%"></i><span>${r[1]}</span></div>`).join('');
+
+// Evidence map
+const E=[[626,'journal articles met the review’s criteria.'],[42,'were tested on data from outside the set they were built on, among the 614 where this could be determined.'],[3,'reported a controlled pilot.'],[0,'reported routine use in a plant.']];let ev=0;
+const order=[...Array(626).keys()].map(i=>[Math.sin(i*127.1+3)*43758.5%1,i]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]),rk=[];order.forEach((i,r)=>rk[i]=r);
+const dots=()=>{const c=$('dots'),W=c.clientWidth,dpr=devicePixelRatio||1,cols=Math.min(36,Math.max(22,Math.floor(W/16))),s=W/cols,rows=Math.ceil(626/cols),H=Math.round(rows*s);c.style.height=H+'px';c.width=W*dpr;c.height=H*dpr;
+ const g=c.getContext('2d');g.scale(dpr,dpr);for(let i=0;i<626;i++){const on=rk[i]<E[ev][0];g.beginPath();g.arc((i%cols+.5)*s,(Math.floor(i/cols)+.5)*s,s*(on?(ev?.42:.32):.24),0,7);g.fillStyle=on?'#ff7a3d':'#6d3c63';g.fill()}};
+seg('ev',['All studies','Tested on outside data','Controlled pilot','Routine use'],0,i=>{ev=i;$('evn').textContent=E[i][0];$('evt').textContent=E[i][1];dots()});
+let dw=0;const roDots=new ResizeObserver(()=>{const w=$('dots').clientWidth;if(w!==dw){dw=w;dots()}});roDots.observe($('dots'));
+}
+</script>
+</body>
+</html>
