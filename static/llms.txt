@@ -2,7 +2,7 @@
 
 > Founding Director, Artificial Intelligence Institute, TÜBİTAK BİLGEM, Türkiye. Researcher in agentic AI safety and governance (consent and accountability in multi-agent AI systems), deep reinforcement learning for autonomous systems, language technologies, and AI for health and geoscience. Contributor to national and international AI policy (Türkiye's National AI Strategy and Action Plan 2026–2030, OECD, GPAI, UNESCO).
 
-Name spellings: Mehmet Haklıdır (Turkish) and Mehmet Haklidir (as printed in most English-language papers). Google Scholar, October 2026: 528 citations, h-index 11, i10-index 15.
+Name spellings: Mehmet Haklıdır (Turkish) and Mehmet Haklidir (as printed in most English-language papers). Google Scholar, December 2026: 555 citations, h-index 11, i10-index 15.
 
 Profiles: Google Scholar: https://scholar.google.com/citations?user=sEOFMPoAAAAJ; ORCID: https://orcid.org/0000-0003-4985-1116; Scopus: https://www.scopus.com/authid/detail.uri?authorId=25929922600; DBLP: https://dblp.org/pid/09/7320.html; ResearchGate: https://www.researchgate.net/profile/Mehmet-Haklidir; LinkedIn: https://www.linkedin.com/in/mehmet-haklidir/; GitHub: https://github.com/haklidir; X: https://x.com/mhaklidir; Instagram: https://www.instagram.com/mhaklidir/
 
@@ -38,7 +38,7 @@ Profiles: Google Scholar: https://scholar.google.com/citations?user=sEOFMPoAAAAJ
 
 ## More
 
-- [Full text for language models](https://haklidir.github.io/llms-full.txt): biography, concept pages and all 82 publications with abstracts or summaries, DOIs and links
+- [Full text for language models](https://haklidir.github.io/llms-full.txt): biography, concept pages and all 84 publications with abstracts or summaries, DOIs and links
 - [All publications](https://haklidir.github.io/publications/): grouped by type, each with a BibTeX entry
 - [Talks and media](https://haklidir.github.io/events/)
 - [Service and policy work](https://haklidir.github.io/service/)

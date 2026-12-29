@@ -9,7 +9,7 @@ Dr. Mehmet Haklıdır is the founding Director of the TÜBİTAK BİLGEM Artifici
 
 Research interests: Large Language Models, AI Safety & Agentic AI Systems, Deep Reinforcement Learning, Robotics & Autonomous Systems, Decision-Making under Uncertainty, AI Governance & Policy.
 
-Google Scholar, October 2026: 528 citations, h-index 11, i10-index 15.
+Google Scholar, December 2026: 555 citations, h-index 11, i10-index 15.
 
 Profiles: Google Scholar: https://scholar.google.com/citations?user=sEOFMPoAAAAJ; ORCID: https://orcid.org/0000-0003-4985-1116; Scopus: https://www.scopus.com/authid/detail.uri?authorId=25929922600; DBLP: https://dblp.org/pid/09/7320.html; ResearchGate: https://www.researchgate.net/profile/Mehmet-Haklidir; LinkedIn: https://www.linkedin.com/in/mehmet-haklidir/; GitHub: https://github.com/haklidir; X: https://x.com/mhaklidir; Instagram: https://www.instagram.com/mhaklidir/
 
@@ -311,7 +311,7 @@ Before focusing on AI, I worked for more than a decade on high-fidelity modellin
 
 ## Publications
 
-82 publications, newest first.
+84 publications, newest first.
 
 ### Same Financials, Different Identity: A Counterfactual Audit of Demographic Sensitivity in LLM-Based Credit-Risk Scoring
 
@@ -546,6 +546,13 @@ Havvanur Dervişoğlu, Burak Ülver, Rabia Arkan Yurtoğlu, Ruşen Halepmollası
 Links: https://haklidir.github.io/publications/digital-twin-cardiovascular-ict4awe-2023/ | https://doi.org/10.5220/0011859400003476
 Research area: AI for Health
 
+### Minimal İnvaziv Adrenalektomide Yapay Zeka: Derin Öğrenme Kullanılarak Sol Adrenal Venin Tanınması
+
+Berke Şengün, Yalın İşcan, Gözde A. Tataroğlu Özbulak, Nida Kumbasar, Emre Eğriboz, İsmail Cem Sormaz, Nihat Aksakal, Sencer Melih Deniz, Mehmet Haklıdır, Fatih Tunca, Yasemin Giles Şenyürek (2023). Minimal İnvaziv Adrenalektomide Yapay Zeka: Derin Öğrenme Kullanılarak Sol Adrenal Venin Tanınması. 11. Ulusal Endokrin Cerrahi Kongresi (11th National Endocrine Surgery Congress), Antalya, Türkiye, 21-22.
+Links: https://haklidir.github.io/publications/adrenal-ven-yapay-zeka-uekk-2023/
+English title: Artificial Intelligence in Minimally Invasive Adrenalectomy: Recognizing the Left Adrenal Vein Using Deep Learning
+Research area: AI for Health, Computer Vision & Applied AI
+
 ### Load Weight Estimation in Washing Machine Using Soft Sensors with Machine Learning Techniques
 
 Murat Delibalta, İsmail Bilgen, F. Canan Pembe, Erman Kiremit, Hilal İrkil, Mehmet Haklıdır (2023). Load Weight Estimation in Washing Machine Using Soft Sensors with Machine Learning Techniques. 31st Signal Processing and Communications Applications Conference (SIU 2023), 1-4. IEEE.
@@ -623,6 +630,12 @@ Research area: AI for Health
 
 Mahmut Lütfullah Özbilen, Emre Eğriboz, Ruşen Halepmollası, İsmail Bilgen, Mehmet Haklıdır (2021). Deep Reinforcement Learning for Simulation-Based Determination of COVID-19 Pandemic Mitigation Policies. Artificial Intelligence Theory and Applications, 1(2). İzmir Bakırçay Üniversitesi.
 Links: https://haklidir.github.io/publications/covid-mitigation-drl-aita-2021/
+Research area: Reinforcement Learning & Autonomous Systems, AI for Health
+
+### A Deep Reinforcement Learning Approach to Explore Optimal Policies for Covid-19 Pandemic Mitigation: Preliminary Analysis
+
+Mahmut Lütfullah Özbilen, Emre Eğriboz, Ruşen Halepmollası, İsmail Bilgen, Mehmet Haklıdır (2021). A Deep Reinforcement Learning Approach to Explore Optimal Policies for Covid-19 Pandemic Mitigation: Preliminary Analysis. II. International Artificial Intelligence in Health Congress (SYZ 2021), İzmir, Türkiye.
+Links: https://haklidir.github.io/publications/covid-mitigation-drl-syz-2021/
 Research area: Reinforcement Learning & Autonomous Systems, AI for Health
 
 ### Towards Federated Learning in Identification of Medical Images: A Case Study

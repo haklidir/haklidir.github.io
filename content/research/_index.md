@@ -36,7 +36,7 @@ sections:
       - Robot navigation
       metrics:
       - icon: hero/document-text
-        value: '12'
+        value: '13'
         label: papers
       cta:
         text: Read more
@@ -82,7 +82,7 @@ sections:
       - Medical imaging
       metrics:
       - icon: hero/document-text
-        value: '16'
+        value: '18'
         label: papers
       cta:
         text: Read more
@@ -97,7 +97,7 @@ sections:
       - Anomaly detection
       metrics:
       - icon: hero/document-text
-        value: '9'
+        value: '10'
         label: papers
       cta:
         text: Read more

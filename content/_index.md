@@ -70,7 +70,7 @@ sections:
       - Robot navigation
       metrics:
       - icon: hero/document-text
-        value: '12'
+        value: '13'
         label: papers
       cta:
         text: Read more
@@ -116,7 +116,7 @@ sections:
       - Medical imaging
       metrics:
       - icon: hero/document-text
-        value: '16'
+        value: '18'
         label: papers
       cta:
         text: Read more
@@ -131,7 +131,7 @@ sections:
       - Anomaly detection
       metrics:
       - icon: hero/document-text
-        value: '9'
+        value: '10'
         label: papers
       cta:
         text: Read more
@@ -157,7 +157,7 @@ sections:
   id: papers
   content:
     title: Selected Publications
-    text: '[Google Scholar](https://scholar.google.com/citations?user=sEOFMPoAAAAJ), October 2026: 528 citations, h-index 11, i10-index 15.'
+    text: '[Google Scholar](https://scholar.google.com/citations?user=sEOFMPoAAAAJ), December 2026: 555 citations, h-index 11, i10-index 15.'
     count: 10
     filters:
       folders:
