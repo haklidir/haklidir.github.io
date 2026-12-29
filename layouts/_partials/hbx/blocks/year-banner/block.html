@@ -1,0 +1,38 @@
+{{/*
+  Site block: year-banner. One illustrated card linking to a year-in-review page (static/2026/).
+  Used on the home page (content/_index.md).
+
+  content:
+    title: Card title
+    text: One or two sentences
+    cta: Link label
+    url: /2026/
+    image: Wide picture, 1200x420, with empty sky at the top left for the text
+    image_small: Phone picture, 358x394. Below 1024px the text sits above the picture
+*/}}
+{{ $content := .wcBlock.content }}
+<style>
+.year-banner{position:relative;display:block;max-width:75rem;margin:0 auto;border-radius:.75rem;overflow:hidden;background:#7fd0cb;color:#2a0f26;text-decoration:none;box-shadow:0 1px 3px #0003;transition:box-shadow .2s}
+.year-banner:hover{box-shadow:0 10px 24px #0003}
+.year-banner:focus-visible{outline:3px solid #4f46e5;outline-offset:3px}
+.year-banner img{display:block;width:100%;height:auto;margin:0}
+.year-banner{display:flex;flex-direction:column-reverse}
+.year-banner div{padding:1.25rem 1.25rem .5rem;max-width:36rem}
+.year-banner h2{margin:0;font-size:1.75rem;line-height:1.1;font-weight:700;color:inherit}
+.year-banner p{margin:.5rem 0 0;font-size:1rem;line-height:1.4;color:inherit}
+.year-banner span{display:inline-block;margin-top:.6rem;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+@media(min-width:1024px){.year-banner{display:block}.year-banner div{position:absolute;left:0;top:0;padding:1.75rem 2.25rem;max-width:55%}.year-banner h2{font-size:2.5rem}}
+</style>
+<div class="px-4">
+  <a class="year-banner" href="{{ $content.url | relURL }}">
+    <picture>
+      <source media="(min-width:640px)" srcset="{{ $content.image | relURL }}" width="1200" height="420">
+      <img src="{{ $content.image_small | relURL }}" width="358" height="394" alt="" loading="lazy">
+    </picture>
+    <div>
+      <h2>{{ $content.title }}</h2>
+      <p>{{ $content.text }}</p>
+      <span>{{ $content.cta }}</span>
+    </div>
+  </a>
+</div>

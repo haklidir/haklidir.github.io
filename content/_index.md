@@ -28,6 +28,15 @@ sections:
     avatar:
       size: medium
       shape: circle
+- block: year-banner
+  id: year-2026
+  content:
+    title: 2026 in sixteen papers
+    text: A year of research on language models, AI agents, driving and geothermal energy, with six papers you can try.
+    cta: Explore the year
+    url: /2026/
+    image: /2026/banner.webp
+    image_small: /2026/banner-small.webp
 - block: focus-areas
   id: research
   content:
