@@ -6,6 +6,9 @@ main:
   - name: Publications
     url: publications/
     weight: 20
+  - name: 2026 in Papers
+    url: 2026/
+    weight: 25
   - name: Talks & Media
     url: events/
     weight: 30
