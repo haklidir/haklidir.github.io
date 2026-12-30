@@ -72,8 +72,8 @@ interests:
 education:
   - degree: PhD, Control and Automation Engineering
     institution: Istanbul Technical University
-    year: "2011–2022"
-    start: "2011"
+    year: "2015–2022"
+    start: "2015"
     end: "2022"
     summary: |
       Thesis: [Deep Reinforcement Learning for Partially Observable Markov Decision Processes](/publications/phd-thesis-drl-pomdp-2022/)
@@ -84,7 +84,7 @@ education:
     end: "2006"
     summary: |
       Thesis: [Modelling of Sonobuoy for Position Estimation](/publications/msc-thesis-sonobuoy-2006/)
-  - degree: BSc, Mechanical Engineering (minor in Computer Science)
+  - degree: BSc, Mechanical Engineering
     institution: Istanbul University
     year: "1999–2003"
     start: "1999"
