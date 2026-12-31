@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026'ya puan ver</title>
+<meta name="description" content="On iki soru, her cevap 2026’ya artı ya da eksi puan yazar. Sonunda puan kartın çıkar.">
+<link rel="canonical" href="https://haklidir.github.io/puan/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026’ya kaç puan verirsin?">
+<meta property="og:description" content="On iki soru, her cevap 2026’ya artı ya da eksi puan yazar. Sonunda puan kartın çıkar.">
+<meta property="og:url" content="https://haklidir.github.io/puan/">
+<meta name="theme-color" content="#f7a8c4">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Rozha+One&display=swap">
+<style>
+:root{--wall:#f7a8c4;--grout:#ee92b3;--shade:#d9789d;--red:#d7141a;--ink:#14206b;--paper:#fff;--tint:#fde6ef}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:light;color:var(--ink);font:500 16px/1.4 Archivo,system-ui,sans-serif;overflow-x:clip;
+background:var(--wall) repeating-linear-gradient(0deg,var(--grout) 0 2px,transparent 2px 76px);background-image:repeating-linear-gradient(0deg,var(--grout) 0 2px,transparent 2px 76px),repeating-linear-gradient(90deg,var(--grout) 0 2px,transparent 2px 76px)}
+h1,h2,.big{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;border:0;min-height:48px;border-radius:12px;touch-action:manipulation}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h2:focus{outline:0}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#play{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 16px 20px;gap:14px}
+#board{position:relative;width:min(100%,430px);background:var(--red);border-radius:16px;padding:14px;box-shadow:12px 14px 0 var(--shade)}
+#board::before{content:"";position:absolute;left:50%;top:-30px;width:150px;height:32px;translate:-50% 0;background:linear-gradient(to bottom right,transparent calc(50% - 1.5px),var(--ink) calc(50% - 1.5px) calc(50% + 1.5px),transparent calc(50% + 1.5px)) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent calc(50% - 1.5px),var(--ink) calc(50% - 1.5px) calc(50% + 1.5px),transparent calc(50% + 1.5px)) right/50% 100% no-repeat}
+#board::after{content:"";position:absolute;left:50%;top:-36px;width:14px;height:14px;translate:-50% 0;border-radius:50%;background:var(--ink)}
+#scene{display:block;width:100%;height:clamp(96px,21vh,190px);border-radius:8px 8px 0 0;overflow:hidden}
+#scene svg{display:block;width:100%;height:100%}
+#bar{height:18px;background:var(--ink);position:relative;z-index:3}
+#bar::before,#bar::after{content:"";position:absolute;top:5px;width:8px;height:8px;border-radius:50%;background:var(--wall)}
+#bar::before{left:22%}#bar::after{right:22%}
+#pad{position:relative;margin-bottom:14px}
+.leaf{background:var(--paper);padding:14px 16px 18px;min-height:372px;display:flex;flex-direction:column}
+.old{position:absolute;inset:0;z-index:2;transform-origin:20% 0;pointer-events:none}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:2px solid var(--ink);padding-bottom:8px;font-size:14px;line-height:1.2}
+.top b{display:block;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.top .big{font-size:38px;color:var(--red);padding-inline:10px}
+.top>:last-child{text-align:right}
+.leaf h2{font-size:25px;margin:16px 0 14px}
+.opts{display:grid;gap:8px;margin-top:auto}
+.opts button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:8px 14px;background:var(--tint);text-align:left;line-height:1.25;transition:opacity .2s,background .15s}
+@media(hover:hover){.opts button:not(:disabled):hover{background:#fbcfdf}}
+.opts button:disabled{color:var(--ink);opacity:.35;cursor:default}
+.opts button.on{opacity:1;color:#fff;background:var(--ink)}
+.opts button.on.neg{background:var(--red)}
+.opts i{font:700 24px/1 Archivo,sans-serif;font-variant-numeric:tabular-nums;animation:stamp .28s cubic-bezier(.2,1.6,.5,1)}
+@keyframes stamp{from{transform:scale(2.6) rotate(-14deg);opacity:0}}
+.cover{align-items:center;text-align:center}
+.cover .top{align-self:stretch;text-align:left}
+.cover .day{font-size:148px;line-height:.98;color:var(--red);margin-top:10px}
+.cover h1{font-size:32px}
+.cover p{margin:8px 0 16px;max-width:30ch}
+.go{background:var(--ink);color:#fff;font-weight:700;font-size:17px;padding:12px 22px;width:100%}
+.go:hover{background:#0d1650}
+#back{background:none;padding:0 14px;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+#back:disabled{visibility:hidden}
+@media(max-height:700px){#play{justify-content:flex-start}.cover .day{font-size:116px}.leaf{min-height:340px}}
+</style>
+<main id="play">
+  <div id="board">
+    <div id="scene" role="img" aria-label="Yılbaşı gecesi Kız Kulesi ve havai fişekler"></div>
+    <div id="bar"></div>
+    <div id="pad"><section class="leaf cover">
+      <div class="top"><span>Aralık<b>2026</b></span><span></span><span>Perşembe<b>Son yaprak</b></span></div>
+      <div class="big day">31</div>
+      <h1>2026’ya kaç puan verirsin?</h1>
+      <p>On iki soru. Her cevap 2026’ya artı ya da eksi puan yazar.</p>
+      <button class="go" id="start">Puan ver</button>
+    </section></div>
+  </div>
+  <button id="back" disabled>Önceki yaprak</button>
+</main>
+
+<style>
+#end{min-height:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 48px;padding:20px 16px 28px}
+#shot{display:block;width:auto;max-width:100%;height:min(58vh,820px);min-height:340px;object-fit:contain;border-radius:14px;box-shadow:0 0 0 5px #fff,14px 16px 0 5px var(--shade);background:var(--wall)}
+#shot.in{animation:rise .45s cubic-bezier(.2,1.2,.4,1)}
+@keyframes rise{from{transform:translateY(40px) rotate(-3deg);opacity:0}}
+#side{width:min(100%,340px);display:grid;gap:10px}
+#fmt{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:14px;padding:4px}
+#fmt button{background:none;min-height:44px;border-radius:10px;font-weight:700}
+#fmt button[aria-pressed=true]{background:var(--ink);color:#fff}
+#tip{margin:0;background:#fff;border-radius:12px;padding:12px 14px}
+#again{background:none;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+</style>
+<main id="end" hidden>
+  <img id="shot" alt="">
+  <div id="side">
+    <div id="fmt" role="group" aria-label="Görsel boyutu"><button id="f-story" aria-pressed="true">Hikâye</button><button id="f-post" aria-pressed="false">Gönderi</button></div>
+    <button class="go" id="share" hidden>Instagram’da paylaş</button>
+    <button class="go" id="save" hidden>Görseli kaydet</button>
+    <p id="tip" role="status"></p>
+    <button id="again">Baştan oyna</button>
+  </div>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+/* Sorular: m ay, t kartta görünen konu, q soru, o [cevap, puan]. En iyiler toplamı +100, en kötüler toplamı -100. */
+const Q=[
+{m:'Ocak',t:'Kararlar',q:'Ocakta aldığın kararlar ne âlemde?',o:[['Hepsini tuttum, şaka değil',10],['Yarısı hâlâ yaşıyor',4],['Üçüncü haftayı göremediler',-4],['Karar mı almıştım?',-8]]},
+{m:'Şubat',t:'Aşk',q:'Aşk tarafında 2026 ne yaptı?',o:[['Yüzümü güldürdü',8],['Kendimle gayet mutluyum',5],['Görüldü attı, dönmedi',-5],['O konuyu açma kanka',-8]]},
+{m:'Mart',t:'Sürprizler',q:'2026’nın sürprizleri nasıldı?',o:[['Hep güzel yerden geldi',10],['Bir iyi, bir kötü',2],['Sürpriz yoktu, dümdüz yıl',-3],['Bir daha sürpriz istemiyorum',-10]]},
+{m:'Nisan',t:'Haberler',q:'1 Nisan şakası sandın, gerçek çıktı. Neydi?',o:[['Beklemediğim güzel bir haber',6],['Aradığım şeyin cebimden çıkması',3],['Pazartesi sabahı toplantısı',-4],['Her sabah çalan alarm',-6]]},
+{m:'Mayıs',t:'Arkadaşlar',q:'Arkadaşlar bu yıl nasıldı?',o:[['Tam kadro arkamdaydılar',10],['Az ama öz',6],['Grupta var, buluşmada yok',-4],['Planı ben yaptım, kimse gelmedi',-10]]},
+{m:'Haziran',t:'Maç geceleri',q:'Dünya Kupası geceleri nasıl geçti?',o:[['Uykusuz ama çok mutlu',6],['Maç bahane, çekirdek şahane',5],['Ertesi gün masada uyudum',-3],['Kupa mı vardı?',-8]]},
+{m:'Temmuz',t:'Tatil',q:'Tatil işi ne oldu?',o:[['Denize girdim, telefona bakmadım',10],['Üç gün kaçtım, o da yeter',4],['Şezlongda mail cevapladım',-6],['Başkalarının hikâyelerinden izledim',-10]]},
+{m:'Ağustos',t:'Uyku',q:'Uykuyla aran nasıldı?',o:[['Bebek gibi uyudum',8],['Hafta sonu telafi ettim',3],['Gece üçte tavanı izledim',-5],['Uyku neydi, hatırlatsana',-8]]},
+{m:'Eylül',t:'İş, okul',q:'İşte, okulda durumlar?',o:[['Emeğimin karşılığını aldım',10],['Fena değil, yürüyor',4],['O toplantı bir mail olabilirdi',-4],['Pazar akşamları adımı unuttum',-10]]},
+{m:'Ekim',t:'Ekran süresi',q:'Ekran süren ne diyor?',o:[['Gururla gösteririm',6],['İdare eder',2],['Bir video daha dedim, sabah oldu',-4],['Telefon benden ara istedi',-6]]},
+{m:'Kasım',t:'Cüzdan',q:'Kasım indirimlerinde cüzdana ne oldu?',o:[['Sadece lazım olanı aldım',6],['Az hasarla atlattık',2],['Lazım değildi ama indirimdeydi',-4],['O gün bugündür konuşmuyoruz',-6]]},
+{m:'Aralık',t:'Veda',q:'2026 kapıyı çalıp “bir yıl daha kalayım” dese?',o:[['Gel kanka, çay koydum',10],['Bir gece kalır, sabah gider',2],['Evde yokuz',-5],['Zili söktüm',-10]]}];
+const SAY=[[70,'Git ama arada bir ara.'],[40,'Hakkını yemeyelim, güzel yıldın.'],[10,'Fena değildin, daha iyisi olurdu.'],[-9,'Ne kokar ne bulaşır bir yıldın.'],[-39,'Telafi sınavı yok, yine de sağ ol.'],[-69,'Çıkarken kapıyı çek.'],[-999,'Numaranı siliyorum.']];
+
+/* Kız Kulesi, tek çizim: hem sayfada hem paylaşım görselinde */
+const burst=(x,y,r,c,n=14)=>{let s='';for(let k=0;k<n;k++){const a=k/n*Math.PI*2+.2,q=k%2?1:.68,C=Math.cos(a),I=Math.sin(a);s+=`<path d="M${x+C*r*.28} ${y+I*r*.28}L${x+C*r*q} ${y+I*r*q}"/><circle cx="${x+C*r*q*1.14}" cy="${y+I*r*q*1.14}" r="2.6" fill="${c}" stroke="none"/>`}return `<g stroke="${c}" stroke-width="3.2" stroke-linecap="round">${s}</g>`};
+const lights=[40,74,96,140,171,214,250,262,560,588,618,655,690,704,742,770].map((x,k)=>`<rect x="${x}" y="${282+k*7%13}" width="4" height="5"/>`).join('');
+const rip=[[60,346,90],[210,372,120],[120,398,70],[520,350,110],[610,384,130],[330,402,150],[690,366,70],[20,380,50]].map(([x,y,w])=>`<rect x="${x}" y="${y}" width="${w}" height="3" rx="1.5"/>`).join('');
+const SVG=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14206b"/><stop offset="1" stop-color="#d2508f"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a3a8c"/><stop offset="1" stop-color="#14206b"/></linearGradient></defs>
+<rect width="800" height="320" fill="url(#s)"/>
+<circle cx="112" cy="92" r="34" fill="#fff3d6"/><circle cx="126" cy="84" r="29" fill="#243079"/>
+${burst(250,112,78,'#ffd23f',16)}${burst(596,92,86,'#fff',18)}${burst(712,186,46,'#ff9ec4',12)}${burst(168,206,40,'#ff9ec4',12)}
+<path d="M0 290Q60 262 130 272T280 270Q330 284 400 282T560 268Q640 250 710 266T800 262V330H0Z" fill="#5a2f86"/>
+<path d="M590 268v-20q14-18 28 0v20zM586 268v-44h3v44zM619 268v-44h3v44zM60 276v-46l4-10 4 10v46z" fill="#5a2f86"/>
+<g fill="#ffd23f">${lights}</g>
+<rect y="316" width="800" height="104" fill="url(#w)"/><g fill="#f7a8c4" opacity=".55">${rip}</g>
+<path d="M392 346h26v60h-26z" fill="#fff3d6" opacity=".35"/>
+<path d="M286 344q8-26 40-26h166q34 0 42 26z" fill="#2a1a55"/>
+<path d="M314 286h176v34H314z" fill="#fff"/><path d="M446 286h44v34h-44z" fill="#c9b7dd"/>
+<path d="M306 288l16-18h160l16 18z" fill="#d7141a"/><path d="M446 270h36l16 18h-46z" fill="#9c0d20"/>
+<path d="M370 168h66v118h-66z" fill="#fff"/><path d="M412 168h24v118h-24z" fill="#c9b7dd"/>
+<path d="M360 158h86v12h-86z" fill="#fff"/><path d="M414 158h32v12h-32z" fill="#c9b7dd"/>
+<path d="M378 126h50v32h-50z" fill="#fff"/><path d="M410 126h18v32h-18z" fill="#c9b7dd"/>
+<path d="M370 128q4-36 33-46 29 10 33 46z" fill="#39459b"/><path d="M403 82q29 10 33 46h-22q0-28-11-46z" fill="#232e7c"/>
+<path d="M401.500 40h3v44h-3z" fill="#fff"/><path d="M404 42q14-6 26 0t20 0v18q-8 5-20 0t-26 0z" fill="#d7141a"/>
+<g fill="#ffd23f"><path d="M386 134h8v18h-8zM398 134h8v18h-8zM382 188h12v22h-12zM382 228h12v22h-12zM330 296h12v16h-12zM354 296h12v16h-12zM402 296h12v16h-12zM426 296h12v16h-12z"/></g></svg>`;
+$('scene').innerHTML=SVG;
+
+let S={v:'start',i:0,a:[],ord:[],f:'story'},busy=false,url='',blob=null,dl=null;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fmt=n=>n>0?'+'+n:n<0?'\u2212'+-n:'0';
+const pts=k=>Q[k].o[S.a[k]][1];
+const total=()=>S.a.reduce((s,_,k)=>s+pts(k),0);
+const mix=()=>{const r=[0,1,2,3];for(let k=3;k;k--){const j=Math.random()*(k+1)|0;[r[k],r[j]]=[r[j],r[k]]}return r};
+const cover=$('pad').innerHTML;
+
+function stack(){const n=Math.ceil((12-S.i)/2.4);let s=[];for(let k=1;k<=n;k++)s.push(`0 ${k*3-1}px 0 #fff`,`0 ${k*3}px 0 #c9b7dd`);$('pad').style.boxShadow=s.join()}
+function html(){
+  const x=Q[S.i];
+  return `<section class="leaf"><div class="top"><span>Yıl<b>2026</b></span><span class="big">${x.m}</span><span>Puanı<b>${fmt(total())}</b></span></div>
+  <h2 id="q" tabindex="-1">${x.q}</h2><div class="opts">${S.ord[S.i].map(k=>`<button id="o${k}" data-k="${k}"><span>${x.o[k][0]}</span></button>`).join('')}</div></section>`}
+function draw(tear){
+  const pad=$('pad'),old=tear&&!still&&pad.querySelector('.leaf').cloneNode(true);
+  $('play').hidden=S.v=='end';$('end').hidden=S.v!='end';$('back').disabled=S.v!='q';
+  if(S.v!='end'){
+    pad.innerHTML=S.v=='start'?cover:html();stack();
+    if(tear)$('q')?.focus({preventScroll:true});
+  }else shot(true);
+  if(old&&S.v!='end'){
+    old.classList.add('old');old.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));old.setAttribute('aria-hidden','true');old.inert=true;pad.append(old);
+    old.animate([{transform:'none'},{transform:'rotate(7deg) translate(6px,14px)',offset:.3},{transform:'rotate(24deg) translate(120px,130vh)'}],{duration:650,easing:'cubic-bezier(.5,0,.9,.6)'}).finished.catch(()=>{}).then(()=>old.remove());
+  }
+  busy=false}
+$('pad').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||busy)return;
+  if(b.id=='start'){S={...S,v:'q',i:0,a:[],ord:Q.map(mix)};return draw(true)}
+  busy=true;const k=+b.dataset.k,p=Q[S.i].o[k][1];
+  S.a[S.i]=k;b.classList.add('on');if(p<0)b.classList.add('neg');
+  b.insertAdjacentHTML('beforeend',`<i>${fmt(p)}</i>`);
+  $('pad').querySelectorAll('.opts button').forEach(x=>x.disabled=true);
+  $('pad').querySelectorAll('.top b')[1].textContent=fmt(total());
+  setTimeout(()=>{if(S.i<11)S.i++;else S.v='end';draw(true)},850)});
+$('back').onclick=()=>{if(busy)return;if(S.i){S.i--;S.a.length=S.i}else{S.v='start';S.a=[]}draw()};
+$('again').onclick=()=>{S={...S,v:'start',i:0,a:[]};draw();scrollTo(0,0)};
+
+/* Paylaşım görseli */
+const pic=new Promise(r=>{const m=new Image;m.onload=()=>r(m);m.onerror=()=>r(null);m.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(SVG)});
+async function card(f){
+  await Promise.all([document.fonts.load('90px "Rozha One"','Hoşça kal 2026 ğışçöüİ+\u2212'),document.fonts.load('700 40px Archivo','ğışçöüİ a\u2212'),document.fonts.load('500 40px Archivo','ğışçöüİ a')]).catch(()=>{});
+  const m=await pic,W=1080,story=f=='story',H=story?1920:1350,c=document.createElement('canvas');c.width=W;c.height=H;
+  const g=c.getContext('2d'),R='"Rozha One",Georgia,serif',A='Archivo,system-ui,sans-serif';
+  const box=(x,y,w,h,r,col)=>{g.fillStyle=col;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()};
+  const txt=(s,x,y,size,font,col,max,al='center',wt='400')=>{g.textAlign=al;g.fillStyle=col;do g.font=`${wt} ${size}px ${font}`;while(g.measureText(s).width>max&&(size-=4)>20);g.fillText(s,x,y);return size};
+  g.fillStyle='#f7a8c4';g.fillRect(0,0,W,H);g.fillStyle='#ee92b3';
+  for(let k=0;k<=W;k+=180)g.fillRect(k-2,0,4,H);for(let k=story?60:-15;k<=H;k+=180)g.fillRect(0,k-2,W,4);
+  const X=100,B=880,T=story?270:106,E=story?1560:1236,P=30,sh=story?400:330;
+  g.strokeStyle='#14206b';g.lineWidth=7;g.lineJoin='round';const n=T-(story?120:72);g.beginPath();g.moveTo(340,T+8);g.lineTo(540,n);g.lineTo(740,T+8);g.stroke();
+  g.fillStyle='#14206b';g.beginPath();g.arc(540,n,17,0,7);g.fill();
+  box(X+26,T+30,B,E-T,34,'#d9789d');box(X,T,B,E-T,34,'#d7141a');
+  const x=X+P,w=B-2*P,y=T+P;
+  g.save();g.beginPath();g.roundRect(x,y,w,sh+20,[16,16,0,0]);g.clip();
+  if(m){const z=Math.max(w/800,sh/420);g.drawImage(m,x+(w-800*z)/2,y+(story?(sh-420*z)/2:-28*z),800*z,420*z)}g.restore();
+  const L=y+sh,D=E-P-20;
+  for(let k=4;k;k--){box(x,L+60,w,D-L-60+k*6,2,'#c9b7dd');box(x,L+60,w,D-L-60+k*6-2,2,'#fff')}
+  box(x,L,w,D-L,0,'#fff');box(x,L,w,40,0,'#14206b');
+  for(const q of[.22,.78]){g.fillStyle='#f7a8c4';g.beginPath();g.arc(x+w*q,L+20,9,0,7);g.fill()}
+  const s=total(),p=L+40,h=D-p,at=q=>p+h*q,mid=540;
+  txt('2026 sana puanım',mid,at(.155),94,R,'#14206b',w-80);
+  const N=Math.round(h*.5);g.textBaseline='alphabetic';{
+    /* Yazı tipinin işaretleri çok ince, artı ve eksiyi elle çiziyoruz */
+    const d=String(Math.abs(s)),q=s?.44:0;let z=N;g.font=`400 ${z}px ${R}`;
+    const dw=g.measureText(d).width/N,fit=Math.min(N,(w-90)/(dw+q));z=fit;
+    const l=mid-(dw+q)*z/2,by=at(.33)+z*.33;
+    g.fillStyle='#d7141a';g.textAlign='left';g.font=`400 ${z}px ${R}`;g.fillText(d,l+q*z,by);
+    const a=z*.36,k=z*.095,cy=by-z*.32;
+    if(s){g.fillRect(l,cy-k/2,a,k);if(s>0)g.fillRect(l+a/2-k/2,cy-a/2,k,a)}}
+  txt('kanka',mid,at(.655),112,R,'#14206b',w-80);
+  g.fillStyle='#14206b';g.fillRect(x+36,at(.705),w-72,5);g.fillRect(mid-2,at(.73),4,h*.125);
+  const o=S.a.map((_,k)=>[pts(k),Q[k].t]).sort((a,b)=>b[0]-a[0]),b=o[0],z=o[11];
+  [[b,b[0]>0?'Yılı kurtaran':'En az üzen',x+w*.26],[z,z[0]<0?'Yılı batıran':'En az güldüren',x+w*.74]].forEach(([v,l,cx])=>{
+    txt(l,cx,at(.765),32,A,'#14206b',w/2-60,'center','500');
+    txt(`${v[1]} ${fmt(v[0])}`,cx,at(.84),46,A,v[0]<0?'#d7141a':'#14206b',w/2-60,'center','700')});
+  g.fillStyle='#14206b';g.fillRect(x+36,at(.88),w-72,2);
+  txt(SAY.find(q=>s>=q[0])[1],mid,at(.955),42,A,'#14206b',w-80,'center','700');
+  txt('Sen kaç verirdin?',mid,story?1686:1318,story?74:54,R,'#14206b',900);
+  return c}
+let run=0;
+async function shot(first){
+  const r=++run,c=await card(S.f);if(r!=run)return;
+  url=c.toDataURL('image/png');blob=await new Promise(q=>c.toBlob(q,'image/png'));if(r!=run)return;
+  const i=$('shot');i.src=url;i.alt=`2026 sana puanım ${fmt(total())} kanka`;
+  if(first){i.classList.remove('in');void i.offsetWidth;i.classList.add('in');scrollTo(0,0)}
+  tools()}
+const file=()=>new File([blob],'2026-puanim.png',{type:'image/png'});
+const framed=(()=>{try{return self!==top}catch{return true}})(),touch=matchMedia('(pointer:coarse)').matches;
+let noShare=false;
+const tip=t=>$('tip').textContent=t;
+function tools(){
+  let can=false;try{can=!noShare&&!!navigator.canShare?.({files:[file()]})}catch{}
+  $('share').hidden=!can;$('save').hidden=!(dl||!framed);
+  $('save').style.cssText=can?'background:#fff;color:#14206b':'';
+  tip(can?'Açılan menüden Instagram’ı seç.':touch?'Görsele basılı tut, fotoğraflara kaydet, sonra Instagram’da hikâyene ekle.':'Görsele sağ tıklayıp kaydet, sonra Instagram’da paylaş.')}
+$('share').onclick=async()=>{try{await navigator.share({files:[file()]})}catch(e){if(e.name!='AbortError'){noShare=true;tools()}}};
+$('save').onclick=async()=>{
+  if(dl){try{await dl.save({filename:'2026-puanim.png',data:blob});tip('Kaydedildi. Şimdi Instagram’da hikâyene ekle.')}catch{tip('Kaydedilmedi. Görsele basılı tutup da kaydedebilirsin.')}return}
+  const a=document.createElement('a');a.href=url;a.download='2026-puanim.png';a.click()};
+for(const f of['story','post'])$('f-'+f).onclick=()=>{S.f=f;sync();shot()};
+const sync=()=>{for(const f of['story','post'])$('f-'+f).setAttribute('aria-pressed',S.f==f)};
+
+const hot=window.claude?.hot,boot=d=>{if(d&&d.v&&Array.isArray(d.a)&&(d.v=='start'||d.ord?.length==12))S={...S,...d,a:d.v=='end'?d.a:d.a.slice(0,d.i)};sync();draw()};
+hot?.snapshot?.(()=>S);
+hot?.ready?hot.ready(boot):boot(hot?.data);
+window.claude?.use?.('downloads').then(d=>{dl=d;if(blob)tools()}).catch(()=>{});
+}
+</script>
+</body>
+</html>
